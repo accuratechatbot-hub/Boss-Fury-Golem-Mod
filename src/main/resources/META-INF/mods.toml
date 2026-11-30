@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="furygolem"
+version="1.0.0"
+displayName="Fury Golem"
+authors="You"
+description='''A Darkseid-tier raid boss for Minecraft 1.20.1: the Fury Golem.
+Godly strength, three phases, and a Hand of God style power set: Omega Beams (heat vision),
+telekinetic grab and slam, a falling Sun or Moon, time stop, time rewind, reality warping,
+super speed dashes, lightning and a Parademon horde.'''
+
+[[dependencies.furygolem]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.furygolem]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
